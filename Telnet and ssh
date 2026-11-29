@@ -1,0 +1,19 @@
+==============Telnet===============
+gowtham#configure terminal
+gowtham(config)#hostname telnet
+telnet(config)#username ccna secret 1234
+telnet(config)#line vty 0
+telnet(config-line)#login local
+telnet(config-line)#exit
+telnet(config)#end
+
+Pc-->Telnet/SSH-->Target ip-->Username-->Telnet pass--->enable--->Switch password
+
+========SSH===========
+telnet(config)#ip domain-name google.com
+telnet(config)#crypto key generate rsa
+
+How many bits in the modulus [512]: 650
+telnet(config)#ip ssh version 2
+
+Pc-->Telnet/SSH-->Target ip & Username-->Telnet pass--->enable--->Switch password
