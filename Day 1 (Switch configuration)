@@ -1,0 +1,12 @@
+===============Setting Ip to Switch============
+Switch>enable
+Switch#configure terminal
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#hostname gowtham
+gowtham(config)#enable password sudharsan
+gowtham(config)#interface vlan 1
+gowtham(config-if)#ip address 10.1.1.100
+% Incomplete command.
+gowtham(config-if)#ip address 10.1.1.100 255.0.0.0
+gowtham(config-if)#no shutdown
+
